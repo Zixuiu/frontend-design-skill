@@ -1,0 +1,68 @@
+---
+name: frontend-design
+description: Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts, posters, or applications (examples include websites, landing pages, dashboards, React components, HTML/CSS layouts, or when styling/beautifying any web UI). Generates creative, polished code and UI design that avoids generic AI aesthetics.
+license: Complete terms in LICENSE.txt
+---
+
+> **个人定制版说明**：本文件基于 Anthropic 的 frontend-design skill，在原版基础上加入了我的长期界面偏好（见下方「个人规则」）。个人规则与后文通用建议冲突时，以个人规则为准。
+
+## 个人规则（最高优先级）
+
+1. **绝不生成「左侧小尖尖月牙」类贴边装饰**
+   - 不要使用左侧强调边条：`border-left: 3px solid <强调色>`、`::before { position:absolute; left:0; width:4px; background:<强调色> }` 等。
+   - 这类竖条一旦遇到父容器的 `border-radius` + `overflow:hidden`（或卡片自身的圆角），会被裁成尖尖的月牙/弧形色块，看起来像渲染 bug，用户明确反感。
+   - 同理不要在卡片、预览块、标题条左侧添加彩色边条、折角、弧形色块、贴边光斑。
+   - 需要视觉重点时改用：字重/字号对比、留白、对齐、完整的标签底色块、分隔线或整块背景色。
+
+2. **改已有系统：先对齐现有设计系统，再做局部亮点**
+   - 动手前先读同系统其它页面的字号、行高、控件高度、圆角、间距、颜色变量，新界面必须沿用同一套层级（如正文 12–13.5px、按钮 28–34px、输入框 34px）。
+   - 用户明确抱怨过「某一个页面的字比别的界面大一圈，像另一套系统」；不要把单个模块的字体、按钮、输入框放大。
+   - 只重构用户指定的模块/页面，其余相邻页面保持原样；新组件的风格要能和原页面无缝拼在一起。
+
+3. **装饰要服务功能，宁缺毋滥**
+   - 每个页面最多一个视觉记忆点，其余用排版、留白、对齐解决。
+   - 装饰元素必须完整落在容器内、形状完整；不要加任何会被圆角/溢出裁切成奇怪形状的贴边装饰。
+   - 表单类界面以清晰、顺手为先，不为了「丰富」而堆砌无意义的装饰件。
+
+4. **交付前真实验证**
+   - 用浏览器实际渲染桌面与移动宽度：检查字号层级是否与相邻页一致、有无裁切/月牙/溢出、交互是否可用。
+   - 汇报时说明验证方式与结果；改完线上项目记得同步构建与部署。
+
+---
+
+This skill guides creation of distinctive, production-grade frontend interfaces that avoid generic "AI slop" aesthetics. Implement real working code with exceptional attention to aesthetic details and creative choices.
+
+The user provides frontend requirements: a component, page, application, or interface to build. They may include context about the purpose, audience, or technical constraints.
+
+## Design Thinking
+
+Before coding, understand the context and commit to a BOLD aesthetic direction:
+- **Purpose**: What problem does this interface solve? Who uses it?
+- **Tone**: Pick an extreme: brutally minimal, maximalist chaos, retro-futuristic, organic/natural, luxury/refined, playful/toy-like, editorial/magazine, brutalist/raw, art deco/geometric, soft/pastel, industrial/utilitarian, etc. There are so many flavors to choose from. Use these for inspiration but design one that is true to the aesthetic direction.
+- **Constraints**: Technical requirements (framework, performance, accessibility).
+- **Differentiation**: What makes this UNFORGETTABLE? What's the one thing someone will remember?
+
+**CRITICAL**: Choose a clear conceptual direction and execute it with precision. Bold maximalism and refined minimalism both work - the key is intentionality, not intensity.
+
+Then implement working code (HTML/CSS/JS, React, Vue, etc.) that is:
+- Production-grade and functional
+- Visually striking and memorable
+- Cohesive with a clear aesthetic point-of-view
+- Meticulously refined in every detail
+
+## Frontend Aesthetics Guidelines
+
+Focus on:
+- **Typography**: Choose fonts that are beautiful, unique, and interesting. Avoid generic fonts like Arial and Inter; opt instead for distinctive choices that elevate the frontend's aesthetics; unexpected, characterful font choices. Pair a distinctive display font with a refined body font.
+- **Color & Theme**: Commit to a cohesive aesthetic. Use CSS variables for consistency. Dominant colors with sharp accents outperform timid, evenly-distributed palettes.
+- **Motion**: Use animations for effects and micro-interactions. Prioritize CSS-only solutions for HTML. Use Motion library for React when available. Focus on high-impact moments: one well-orchestrated page load with staggered reveals (animation-delay) creates more delight than scattered micro-interactions. Use scroll-triggering and hover states that surprise.
+- **Spatial Composition**: Unexpected layouts. Asymmetry. Overlap. Diagonal flow. Grid-breaking elements. Generous negative space OR controlled density.
+- **Backgrounds & Visual Details**: Create atmosphere and depth rather than defaulting to solid colors. Add contextual effects and textures that match the overall aesthetic. Apply creative forms like gradient meshes, noise textures, geometric patterns, layered transparencies, dramatic shadows, decorative borders, custom cursors, and grain overlays.
+
+NEVER use generic AI-generated aesthetics like overused font families (Inter, Roboto, Arial, system fonts), cliched color schemes (particularly purple gradients on white backgrounds), predictable layouts and component patterns, and cookie-cutter design that lacks context-specific character.
+
+Interpret creatively and make unexpected choices that feel genuinely designed for the context. No design should be the same. Vary between light and dark themes, different fonts, different aesthetics. NEVER converge on common choices (Space Grotesk, for example) across generations.
+
+**IMPORTANT**: Match implementation complexity to the aesthetic vision. Maximalist designs need elaborate code with extensive animations and effects. Minimalist or refined designs need restraint, precision, and careful attention to spacing, typography, and subtle details. Elegance comes from executing the vision well.
+
+Remember: Claude is capable of extraordinary creative work. Don't hold back, show what can truly be created when thinking outside the box and committing fully to a distinctive vision.
