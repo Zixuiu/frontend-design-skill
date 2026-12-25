@@ -38,6 +38,11 @@ license: Complete terms in LICENSE.txt
    - 背景用纯白 `#FFFFFF` 或中性冷灰；分隔线、描边用中性灰（如 `#E5E7EB`），不用偏暖的 `#E3E1DA`。
    - 卡片靠描边、留白和轻微阴影与白底区分，不靠底色偏黄来营造「纸张氛围」。
 
+7. **动效要快，不要慢吞吞的淡入**
+   - 滚动渐显、入场动画控制在 **150–200ms**，位移幅度小（≤10px）；不要 400ms 以上的缓慢淡入，也不要逐项累加的 stagger 延迟（animation-delay 排队）。
+   - hover / 焦点过渡 120–160ms；用户明确嫌「下滑出现的缓慢动画」太慢。
+   - `prefers-reduced-motion: reduce` 下直接显示，不播动画。
+
 ---
 
 This skill guides creation of distinctive, production-grade frontend interfaces that avoid generic "AI slop" aesthetics. Implement real working code with exceptional attention to aesthetic details and creative choices.
