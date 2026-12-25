@@ -55,6 +55,10 @@ license: Complete terms in LICENSE.txt
    - 默认态页面保持干净：只在用户操作真的失败时，在操作结果处用一行具体原因说明（如「今日评论已达上限，明天再试」），不预先挂一条常驻警告。
    - 警示色（黄/橙底、红底）只留给阻断性错误和不可逆操作确认，且文案要短、直接说后果和下一步，不堆背景知识、不配 emoji。
 
+9. **不要重复导航标题**
+   - 左侧或顶部导航已经高亮当前页的，右侧内容区顶栏不要再把同一个页面名写一遍（例如左侧选中「总览」，右侧顶栏又写「总览」）。用户明确嫌这种重复标题。
+   - 顶栏要么去掉页面名、只留账号或业务信息，要么换成带业务上下文的具体标题 / 面包屑；如果手机端侧栏收起后需要标题，只在移动端断点单独处理，不要为了移动端在桌面端保留重复标题。
+
 ---
 
 This skill guides creation of distinctive, production-grade frontend interfaces that avoid generic "AI slop" aesthetics. Implement real working code with exceptional attention to aesthetic details and creative choices.
