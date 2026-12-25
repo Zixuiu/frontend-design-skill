@@ -76,6 +76,10 @@ license: Complete terms in LICENSE.txt
    - 适用于侧栏、内容区、弹窗、下拉列表、命令面板结果、表格横向滚动容器等全部滚动容器，而不是只改其中一个。
    - 隐藏滚动条后要保证容器仍然可滚（滚轮 / 触控板 / 键盘 PageDown、方向键可用），不能把内容裁掉或让滚动失效。
 
+13. **同一时间只允许开一个下拉弹层，筛选条件收进下拉面板**
+   - 点开新的下拉框 / 弹层时，自动关闭其它已打开的；点外部或按 Esc 收起。不能让多个下拉同时展开铺满页面。
+   - 表格页的筛选条件不要全部平铺在工具栏上，统一收进一个「筛选 ▾」下拉面板；面板里按格排列各筛选项，已选条件在按钮上显示数量。
+
 ---
 
 This skill guides creation of distinctive, production-grade frontend interfaces that avoid generic "AI slop" aesthetics. Implement real working code with exceptional attention to aesthetic details and creative choices.
