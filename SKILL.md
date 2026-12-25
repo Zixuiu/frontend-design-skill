@@ -43,6 +43,12 @@ license: Complete terms in LICENSE.txt
    - hover / 焦点过渡 120–160ms；用户明确嫌「下滑出现的缓慢动画」太慢。
    - `prefers-reduced-motion: reduce` 下直接显示，不播动画。
 
+8. **不要做黄底警示条 / 吓人的风控提示**
+   - 不要设计通栏的黄色、橙色警示区块：如 `⚠️ 平台风控提示：单账号每天点赞建议不超过…出现「安全限制/300017」请立即停几天…首次使用请先跑 xxx` 这类运维话术 + emoji 的提示条。用户明确嫌它「多丑」，要求界面里根本不出现。
+   - 平台规则、限额建议、校准命令、内部排障步骤这类内容属于**文档/帮助**，不放默认界面；要给人看就收进「帮助 / 使用说明」折叠区或设置页的说明文字里。
+   - 默认态页面保持干净：只在用户操作真的失败时，在操作结果处用一行具体原因说明（如「今日评论已达上限，明天再试」），不预先挂一条常驻警告。
+   - 警示色（黄/橙底、红底）只留给阻断性错误和不可逆操作确认，且文案要短、直接说后果和下一步，不堆背景知识、不配 emoji。
+
 ---
 
 This skill guides creation of distinctive, production-grade frontend interfaces that avoid generic "AI slop" aesthetics. Implement real working code with exceptional attention to aesthetic details and creative choices.
