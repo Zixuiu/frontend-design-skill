@@ -28,6 +28,16 @@ license: Complete terms in LICENSE.txt
    - 用浏览器实际渲染桌面与移动宽度：检查字号层级是否与相邻页一致、有无裁切/月牙/溢出、交互是否可用。
    - 汇报时说明验证方式与结果；改完线上项目记得同步构建与部署。
 
+5. **禁用中文衬线字体（宋体 / 明体类）**
+   - 标题、大序号、引文、正文一律不用衬线/宋体字体栈：`"Noto Serif SC"`、`"Source Han Serif SC"`、`"Songti SC"`、`"STZhongsong"`、`"SimSun"`、`Georgia` 配中文等都不行；用户明确要求「把这个字体禁用掉」。
+   - 中文统一用无衬线：`"PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif`；数字/端口用等宽：`"JetBrains Mono", "SF Mono", Consolas, monospace`。
+   - 没有衬线体后，层级靠**字重**（标题 700–800、正文 400–500）、**字号**与**字距**（大标题收紧、小标签拉开）建立，不要为了「有设计感」再引入别的装饰字体。
+
+6. **禁用「纸质感 / 暖黄」底色与纸纹叠加**
+   - 不要用米黄、米白、暖灰纸底色：`#F7F6F2`、`#FAF8F3`、`#F5F1E8` 这类一律不要；也不要加噪点/纸张纹理（`feTurbulence` 颗粒叠加、纹理底图）。
+   - 背景用纯白 `#FFFFFF` 或中性冷灰；分隔线、描边用中性灰（如 `#E5E7EB`），不用偏暖的 `#E3E1DA`。
+   - 卡片靠描边、留白和轻微阴影与白底区分，不靠底色偏黄来营造「纸张氛围」。
+
 ---
 
 This skill guides creation of distinctive, production-grade frontend interfaces that avoid generic "AI slop" aesthetics. Implement real working code with exceptional attention to aesthetic details and creative choices.
