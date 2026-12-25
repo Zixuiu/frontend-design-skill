@@ -1,10 +1,12 @@
 ---
 name: frontend-design
-description: Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts, posters, or applications (examples include websites, landing pages, dashboards, React components, HTML/CSS layouts, or when styling/beautifying any web UI). Generates creative, polished code and UI design that avoids generic AI aesthetics.
+description: "Create distinctive, production-grade frontend interfaces and audit/reshape existing UI. MUST use this skill BEFORE any change to web pages, CSS, components, dashboards, or frontend layout — including small style tweaks and bug fixes. Contains the owner's mandatory personal UI rules (no left accent bars, no serif Chinese fonts, no paper-beige backgrounds, fast motion, no yellow warning banners, no duplicate nav titles, no per-system uniform templates, always hide scrollbar thumbs)."
 license: Complete terms in LICENSE.txt
 ---
 
 > **个人定制版说明**：本文件基于 Anthropic 的 frontend-design skill，在原版基础上加入了我的长期界面偏好（见下方「个人规则」）。个人规则与后文通用建议冲突时，以个人规则为准。
+>
+> **强制**：任何前端/界面改动（改 CSS、加组件、重定样式、修界面 bug，哪怕只改一行样式）开始前必须先读完整份「个人规则」，改完逐条自检，不得凭记忆或跳过。
 
 ## 个人规则（最高优先级）
 
